@@ -431,9 +431,9 @@ Use Piloterr from your own language with a typed client:
 - [Apartments Scraper API](https://github.com/piloterr/apartments-scraper)
 - [Argenprop Scraper API](https://github.com/piloterr/argenprop-scraper)
 - [Centris Scraper API](https://github.com/piloterr/centris-scraper)
+- [Domain.com.au Scraper API](https://github.com/piloterr/domaincomau-scraper)
 - [Fotocasa Scraper API](https://github.com/piloterr/fotocasa-scraper)
 - [Funda Scraper API](https://github.com/piloterr/funda-scraper)
-- [Idealista Scraper API](https://github.com/piloterr/idealista-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
