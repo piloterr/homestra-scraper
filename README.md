@@ -15,8 +15,8 @@ Use it for property price monitoring, market analytics, investment sourcing or r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Homestra Ad API](#homestra-ad-api) | `/v2/homestra/ad` | 1 | Retrieve detailed property listing data from Homestra, including price, size, location, features, photos, and nearby properties. |
-| [Homestra Search API](#homestra-search-api) | `/v2/homestra/search` | 1 | Search Homestra property listings using a direct search URL with filters, returning structured results with prices, sizes, locations, and photos. |
+| [Homestra Ad API](#homestra-ad-api) | `/v2/homestra/ad` | 100 | Retrieve detailed property listing data from Homestra, including price, size, location, features, photos, and nearby properties. |
+| [Homestra Search API](#homestra-search-api) | `/v2/homestra/search` | 100 | Search Homestra property listings using a direct search URL with filters, returning structured results with prices, sizes, locations, and photos. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Retrieve detailed property listing data from Homestra, including price, size, location, features, photos, and nearby properties.
 
-`GET | POST https://api.piloterr.com/v2/homestra/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/homestra/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -222,7 +222,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Homestra property listings using a direct search URL with filters, returning structured results with prices, sizes, locations, and photos.
 
-`GET | POST https://api.piloterr.com/v2/homestra/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/homestra/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -400,7 +400,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/homestra/ad` **1**, `/v2/homestra/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/homestra/ad` **100**, `/v2/homestra/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Homestra API return?
 
